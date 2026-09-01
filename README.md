@@ -469,19 +469,13 @@ This project gave me practical experience with:
 
 ---
 
-## GitHub
-
-[AI Relocation & City Planning Assistant](https://github.com/Prasad7856/AI-Relocation-City-Planning-Assistant)
-
----
-
 ## Contact
 
 If you're working on AI agents, LangGraph, MCP, or production-oriented AI systems, I'd be happy to connect and discuss the ideas behind this project.
 
 **Prasad Chavan**
 
-* **LinkedIn:** Add your LinkedIn profile
+* **LinkedIn:** https://www.linkedin.com/in/mynameisprasad/
 * **GitHub:** [github.com/Prasad7856](https://github.com/Prasad7856)
 
 ---
