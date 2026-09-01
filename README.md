@@ -297,14 +297,19 @@ The application provides a simple interface where users can describe their reloc
 
 <img width="1920" height="1080" alt="Home page" src="https://github.com/user-attachments/assets/f01130ed-29d6-41f1-85b7-3c2a947847f8" />
 
+### Agent Execution
+<img width="1920" height="1080" alt="Home page 1" src="https://github.com/user-attachments/assets/fc0cf5e3-0872-4d04-95b1-14410bd4652d" />
 
-### Architecture Diagram
+### Human-in-the-Loop Approval
+<img width="1920" height="1080" alt="Human in loop 1" src="https://github.com/user-attachments/assets/09cd560c-62a5-4677-ac58-305f0eb43a87" />
 
-The architecture diagram shows the interaction between the React frontend, FastAPI backend, LangGraph workflow, supervisor, specialist agents, MCP tools, and human approval layer.
+### Final Recommendation
+<img width="1920" height="1080" alt="final response" src="https://github.com/user-attachments/assets/5396c5ee-b838-4f10-9a1a-8d3d0c3fe17d" />
 
-![System Architecture](images/architecture.png)
+### Conversation History
 
-> **Note:** Place your screenshots inside the `images/` directory and update the filenames if your actual image names are different.
+Users can access their previous relocation conversations and review past recommendations from the history page.
+<img width="1920" height="1080" alt="history" src="https://github.com/user-attachments/assets/626aa49c-3b45-4fb5-b971-2cc3305a19c5" />
 
 ---
 
