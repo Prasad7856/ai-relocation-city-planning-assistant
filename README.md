@@ -1,4 +1,4 @@
-# AI Relocation & City Planning Assistant
+# 🤖 AI Relocation & City Planning Assistant
 
 An AI-powered relocation assistant that turns a natural-language relocation request into a structured, personalised city recommendation.
 
@@ -10,7 +10,7 @@ The project was built to explore how multi-agent AI systems can be designed as c
 
 ---
 
-## Overview
+## 🧭 Overview
 
 The application uses a **supervisor-driven multi-agent architecture** built with LangGraph and LangChain.
 
@@ -28,15 +28,15 @@ The main design goal is to avoid unnecessary agent execution while keeping the w
 
 ---
 
-## Key Features
+## ✨ Key Features
 
-### Supervisor-Based Agent Routing
+### 🎯 Supervisor-Based Agent Routing
 
 A supervisor agent analyses the user's request and determines which specialist agents are relevant.
 
 Instead of executing every agent for every query, the workflow dynamically routes the request based on what the user actually needs.
 
-### Multi-Agent Research
+### 🤝 Multi-Agent Research
 
 The system separates different responsibilities into specialised agents:
 
@@ -48,13 +48,13 @@ The system separates different responsibilities into specialised agents:
 * **Weather Agent** — retrieves current weather and forecast information.
 * **Relocation Planner Agent** — consolidates the available research into the final recommendation.
 
-### Shared Workflow State
+### 🧠 Shared Workflow State
 
 The agents contribute to a shared workflow state rather than operating as isolated LLM calls.
 
 This allows downstream agents to consume relevant research and enables the final planner to generate a recommendation based on the accumulated results.
 
-### MCP-Based External Tools
+### 🔌 MCP-Based External Tools
 
 The application uses an MCP client-server architecture to separate agent reasoning from external tool access.
 
@@ -63,13 +63,13 @@ The application uses an MCP client-server architecture to separate agent reasoni
 
 This keeps external data access modular and allows tools to be integrated independently of the agent logic.
 
-### Human-in-the-Loop Approval
+### 👤 Human-in-the-Loop Approval
 
 The generated recommendation is not immediately treated as final.
 
 A human approval step allows the user to review the recommendation before the workflow is completed.
 
-### Structured Final Recommendation
+### 📋 Structured Final Recommendation
 
 The final output is consolidated into a structured relocation plan containing information such as:
 
@@ -85,14 +85,13 @@ The final output is consolidated into a structured relocation plan containing in
 
 ---
 
-## Architecture
+## 🏗️ Architecture
 
 The application follows a workflow-oriented architecture where the frontend, API layer, agent orchestration, specialist agents, and external tools have clearly separated responsibilities.
 
-<img width="1536" height="1024" alt="Realocation architecture" src="https://github.com/user-attachments/assets/a0025c69-5733-415e-bb86-769831d0e1ff" />
+<img width="1536" height="1024" alt="Relocation architecture" src="https://github.com/user-attachments/assets/a0025c69-5733-415e-bb86-769831d0e1ff" />
 
-
-### Project Flow
+### 🔄 Project Flow
 
 The complete workflow can be understood as the following sequence:
 
@@ -161,7 +160,7 @@ Supervisor Agent
                    React.js UI
 ```
 
-### How the Workflow Works
+### 🔍 How the Workflow Works
 
 **1. User Request**
 
@@ -201,7 +200,7 @@ This creates an explicit human control point rather than allowing the AI workflo
 
 ---
 
-## Why LangGraph?
+## 🧩 Why LangGraph?
 
 A simple sequence of LLM calls could have been used for a basic prototype, but this application required conditional routing, shared state, multiple specialised agents, and human approval.
 
@@ -218,13 +217,13 @@ It provides the structure required to manage:
 
 ---
 
-## What Made This Project Technically Interesting?
+## 💡 What Made This Project Technically Interesting?
 
 The challenging part was not simply generating a relocation recommendation with an LLM.
 
 The more interesting engineering problem was designing the **workflow around the LLM**.
 
-### Agent Routing
+### 🎯 Agent Routing
 
 The supervisor needs to determine which agents are relevant to the user's request.
 
@@ -232,25 +231,25 @@ For example, a query focused primarily on housing and commute does not necessari
 
 This turns the problem into an orchestration and routing problem rather than a simple generation task.
 
-### State Management
+### 🧠 State Management
 
 Multiple agents contribute information to the same workflow.
 
 Maintaining structured state allows the final planner to consume the accumulated research in a predictable way.
 
-### Tool Integration
+### 🔌 Tool Integration
 
 External research and weather data are separated from the agent logic through MCP.
 
 This creates a cleaner boundary between reasoning and tool execution and makes the system easier to extend.
 
-### Human Control
+### 👤 Human Control
 
 The human approval step introduces an explicit control boundary between AI-generated recommendations and the final response.
 
 This is particularly relevant for AI applications where recommendations can influence real-world decisions.
 
-### Modular Agent Design
+### 🧱 Modular Agent Design
 
 Each agent has a defined responsibility instead of simply adding agents for the sake of having a multi-agent architecture.
 
@@ -258,9 +257,9 @@ This makes the system easier to reason about, debug, and extend.
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-### AI & Agent Orchestration
+### 🤖 AI & Agent Orchestration
 
 * **Python**
 * **LangGraph**
@@ -268,19 +267,19 @@ This makes the system easier to reason about, debug, and extend.
 * **LLMs**
 * **Multi-Agent Architecture**
 
-### Tool Integration
+### 🔌 Tool Integration
 
 * **Model Context Protocol (MCP)**
 * **Tavily MCP**
 * **Weather MCP**
 
-### Backend
+### ⚙️ Backend
 
 * **FastAPI**
 * **Pydantic**
 * **Uvicorn**
 
-### Frontend
+### 🎨 Frontend
 
 * **React.js**
 * **JavaScript**
@@ -289,33 +288,43 @@ This makes the system easier to reason about, debug, and extend.
 
 ---
 
-## Screenshots & Demo
+## 📸 Screenshots & Demo
 
-### Application Home Page
+### 🏠 Application Home Page
 
 The application provides a simple interface where users can describe their relocation requirements using natural language.
 
 <img width="1920" height="1080" alt="Home page" src="https://github.com/user-attachments/assets/f01130ed-29d6-41f1-85b7-3c2a947847f8" />
 
-### Agent Execution
-<img width="1920" height="1080" alt="Home page 1" src="https://github.com/user-attachments/assets/fc0cf5e3-0872-4d04-95b1-14410bd4652d" />
+### ⚡ Agent Execution
 
-### Human-in-the-Loop Approval
-<img width="1920" height="1080" alt="Human in loop 1" src="https://github.com/user-attachments/assets/09cd560c-62a5-4677-ac58-305f0eb43a87" />
+Shows the selected agents and their execution progress based on the user's query.
 
-### Final Recommendation
-<img width="1920" height="1080" alt="final response" src="https://github.com/user-attachments/assets/5396c5ee-b838-4f10-9a1a-8d3d0c3fe17d" />
+<img width="1920" height="1080" alt="Agent execution" src="https://github.com/user-attachments/assets/fc0cf5e3-0872-4d04-95b1-14410bd4652d" />
 
-### Conversation History
+### 👤 Human-in-the-Loop Approval
 
-Users can access their previous relocation conversations and review past recommendations from the history page.
-<img width="1920" height="1080" alt="history" src="https://github.com/user-attachments/assets/626aa49c-3b45-4fb5-b971-2cc3305a19c5" />
+The generated recommendation is presented for user review and approval before the workflow is finalised.
+
+<img width="1920" height="1080" alt="Human in loop" src="https://github.com/user-attachments/assets/09cd560c-62a5-4677-ac58-305f0eb43a87" />
+
+### 📋 Final Recommendation
+
+The final response consolidates the research performed by the selected agents into a structured relocation plan.
+
+<img width="1920" height="1080" alt="Final recommendation" src="https://github.com/user-attachments/assets/5396c5ee-b838-4f10-9a1a-8d3d0c3fe17d" />
+
+### 🕘 Conversation History
+
+Users can access previous relocation conversations and review past recommendations from the history page.
+
+<img width="1920" height="1080" alt="Conversation history" src="https://github.com/user-attachments/assets/626aa49c-3b45-4fb5-b971-2cc3305a19c5" />
 
 ---
 
-## Installation & Setup
+## 🚀 Installation & Setup
 
-### Prerequisites
+### 📋 Prerequisites
 
 Make sure the following are installed:
 
@@ -326,7 +335,7 @@ Make sure the following are installed:
 
 You will also need API credentials for the LLM and external services used by the application.
 
-### Clone the Repository
+### 1️⃣ Clone the Repository
 
 ```bash
 git clone https://github.com/Prasad7856/AI-Relocation-City-Planning-Assistant.git
@@ -334,7 +343,7 @@ git clone https://github.com/Prasad7856/AI-Relocation-City-Planning-Assistant.gi
 cd AI-Relocation-City-Planning-Assistant
 ```
 
-### Backend Setup
+### 2️⃣ Backend Setup
 
 Create and activate a virtual environment:
 
@@ -360,7 +369,7 @@ Install the dependencies:
 pip install -r requirements.txt
 ```
 
-### Environment Variables
+### 3️⃣ Environment Variables
 
 Create a `.env` file in the project root and configure the required credentials.
 
@@ -374,7 +383,7 @@ GROQ_MODEL=your_model_name
 
 Use the exact environment variables expected by your current project configuration.
 
-### Start the Backend
+### 4️⃣ Start the Backend
 
 From the backend/project directory:
 
@@ -382,7 +391,7 @@ From the backend/project directory:
 uvicorn main:app --reload
 ```
 
-### Frontend Setup
+### 5️⃣ Frontend Setup
 
 Navigate to the frontend directory:
 
@@ -406,11 +415,11 @@ Open the local frontend URL displayed by Vite.
 
 ---
 
-## Future Improvements
+## 🔮 Future Improvements
 
 There are several areas where this project could be taken further.
 
-### Better Agent Evaluation
+### 📊 Better Agent Evaluation
 
 Introduce automated evaluation for:
 
@@ -419,15 +428,15 @@ Introduce automated evaluation for:
 * Recommendation consistency
 * Final response quality
 
-### More Reliable Data Sources
+### 🌐 More Reliable Data Sources
 
 Combine web research with structured datasets and verified APIs for areas such as housing prices, transportation, and cost of living.
 
-### Persistent User Preferences
+### 🧑‍💻 Persistent User Preferences
 
 Allow users to maintain relocation preferences across multiple conversations and refine recommendations over time.
 
-### Observability
+### 📈 Observability
 
 Add tracing and monitoring for:
 
@@ -438,17 +447,17 @@ Add tracing and monitoring for:
 * Failures
 * Token consumption
 
-### Explainable Recommendations
+### 🔎 Explainable Recommendations
 
 Introduce a more explicit scoring mechanism so users can understand why a particular city or neighbourhood was recommended.
 
-### Production Readiness
+### ☁️ Production Readiness
 
 For a production deployment, the system could be extended with authentication, rate limiting, caching, monitoring, stronger validation, and scalable infrastructure.
 
 ---
 
-## Engineering Takeaways
+## 🎓 Engineering Takeaways
 
 This project reinforced an important lesson for me: **building an AI application is less about adding more LLM calls and more about designing the system around them.**
 
@@ -469,7 +478,7 @@ This project gave me practical experience with:
 
 ---
 
-## Contact
+## 🔗 Contact
 
 If you're working on AI agents, LangGraph, MCP, or production-oriented AI systems, I'd be happy to connect and discuss the ideas behind this project.
 
@@ -480,6 +489,6 @@ If you're working on AI agents, LangGraph, MCP, or production-oriented AI system
 
 ---
 
-## License
+## 📄 License
 
 This project is intended for learning, experimentation, and demonstration purposes.
