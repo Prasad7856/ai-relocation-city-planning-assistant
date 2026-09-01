@@ -89,7 +89,8 @@ The final output is consolidated into a structured relocation plan containing in
 
 The application follows a workflow-oriented architecture where the frontend, API layer, agent orchestration, specialist agents, and external tools have clearly separated responsibilities.
 
-![System Architecture](images/architecture.png)
+<img width="1536" height="1024" alt="Realocation architecture" src="https://github.com/user-attachments/assets/a0025c69-5733-415e-bb86-769831d0e1ff" />
+
 
 ### Project Flow
 
@@ -294,7 +295,8 @@ This makes the system easier to reason about, debug, and extend.
 
 The application provides a simple interface where users can describe their relocation requirements using natural language.
 
-![Application Home Page](images/home-page.png)
+<img width="1920" height="1080" alt="Home page" src="https://github.com/user-attachments/assets/f01130ed-29d6-41f1-85b7-3c2a947847f8" />
+
 
 ### Architecture Diagram
 
